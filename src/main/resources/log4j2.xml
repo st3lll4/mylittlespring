@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout
+                    pattern="%c{5}:%L [%p] %msg%n"/>
+        </Console>
+    </Appenders>
+    <Loggers>
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+        </Root>
+
+        <Logger name="repositories"
+                level="INFO"
+                additivity="false">
+
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <Logger name="config"
+                level="INFO"
+                additivity="false">
+
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <Logger name="servlets"
+                level="INFO"
+                additivity="false">
+
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <Logger name="utils"
+                level="INFO"
+                additivity="false">
+
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+    </Loggers>
+</Configuration>
